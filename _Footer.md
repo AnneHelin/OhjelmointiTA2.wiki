@@ -6,3 +6,4 @@ Ennen asentamista pitää kytkeä Python-ohjelmat pois pakettihallintasovellukse
 https://github.com/AnneHelin/OhjelmointiTA2/blob/main/Docs/Pictures/11%20laajennukset.png
 
 kuva 2
+
